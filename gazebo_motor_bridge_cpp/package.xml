@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>gazebo_motor_bridge_cpp</name>
+  <version>0.0.0</version>
+  <description>ROS2 to Gazebo Transport motor bridge for Gazebo Harmonic</description>
+
+  <maintainer email="bao@todo.todo">bao</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+
+  <!-- pkg-config cho find_package(PkgConfig) + pkg_check_modules -->
+  <build_depend>pkg-config</build_depend>
+
+  <!-- Gazebo Harmonic libs -->
+  <build_depend>gz-transport13</build_depend>
+  <build_depend>gz-msgs10</build_depend>
+  <exec_depend>gz-transport13</exec_depend>
+  <exec_depend>gz-msgs10</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
